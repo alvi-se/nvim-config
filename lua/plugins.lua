@@ -51,6 +51,11 @@ vim.pack.add({
 	"https://github.com/goolord/alpha-nvim",
 	"https://github.com/folke/trouble.nvim",
 	"https://github.com/folke/which-key.nvim",
+	-- LaTeX on Neovim
+	"https://github.com/lervag/vimtex",
+
+	-- Collection of snippets
+	"https://github.com/rafamadriz/friendly-snippets"
 })
 
 -------------------------------------------------
@@ -78,6 +83,7 @@ vim.cmd("colorscheme cyberdream")
 
 -- Autopairs
 require("nvim-autopairs").setup({
+	-- Use TreeSitter to check for pairs
 	check_ts = true,
 })
 
@@ -131,9 +137,12 @@ vim.keymap.set('n', '<C-n>', '<CMD>Neotree toggle reveal<CR>', { desc = "Toggle 
 -------------------------------------------------
 
 -- Toggle Trouble (diagnostics)
-vim.keymap.set('n', '<leader>xx', '<cmd>Trouble diagnostics toggle focus=false win.position=bottom<cr>', { desc = "LSP Definitions / references / ... (Trouble)" })
+vim.keymap.set('n', '<leader>xx', '<cmd>Trouble diagnostics toggle focus=false win.position=bottom<cr>',
+	{ desc = "LSP Definitions / references / ... (Trouble)" })
 
 -------------------------------------------------
 
 -- Buffer Local Keymaps (which-key)
-vim.keymap.set('n', '<leader>?', function() require('which-key').show({ global = false }) end, { desc = "Buffer Local Keymaps (which-key)" })
+vim.keymap.set('n', '<leader>?', function() require('which-key').show({ global = false }) end,
+	{ desc = "Buffer Local Keymaps (which-key)" })
+
