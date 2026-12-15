@@ -1,3 +1,19 @@
+-- LSP configuration
+-- LSP works with three plugins: 
+-- - mason.nvim
+-- - lspconfig.nvim
+-- - lspconfig-mason
+--
+-- Neovim has native LSP support. However, each LSP has to be downloaded
+-- and configured individually. This is why the plugins come in handy.
+--
+-- Mason lets you download lets you download language servers.
+-- lspconfig provides ready-to-use configurations for each language server.
+-- But how does lspconfig know which language servers are installed? This is
+-- what lspconfig-mason does: it looks at which language servers are installed
+-- on Mason and automatically enable the corresponding config of lspconfig.
+
+
 -- This is where you enable features that only work
 -- if there is a language server active in the file
 vim.api.nvim_create_autocmd("LspAttach", {
@@ -55,3 +71,4 @@ vim.opt.signcolumn = "yes"
 vim.diagnostic.config({
 	virtual_text = true,
 })
+
