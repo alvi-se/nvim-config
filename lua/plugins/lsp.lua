@@ -19,7 +19,7 @@
 vim.api.nvim_create_autocmd("LspAttach", {
 	desc = "LSP actions",
 	callback = function(event)
-		local opts = { buffer = event.buf }
+		local opts = { buf = event.buf }
 
 		vim.keymap.set("n", "K", "<cmd>lua vim.lsp.buf.hover()<cr>", opts)
 		vim.keymap.set("n", "gd", "<cmd>lua vim.lsp.buf.definition()<cr>", opts)
@@ -67,7 +67,7 @@ require("blink.cmp").setup({
 
 -- Reserve a space in the gutter
 -- This will avoid an annoying layout shift in the screen
-vim.opt.signcolumn = "yes"
+vim.o.signcolumn = "yes"
 vim.diagnostic.config({
 	virtual_text = true,
 })

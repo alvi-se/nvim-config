@@ -1,14 +1,14 @@
 -- Show line numbers
-vim.opt.number = true
-vim.opt.scrolloff = 10
-vim.opt.guifont = "JetBrainsMono_Nerd_Font:h11"
+vim.o.number = true
+vim.o.scrolloff = 10
+vim.o.guifont = "JetBrainsMono_Nerd_Font:h11"
 -- Size of a tab character
-vim.opt.tabstop = 4
+vim.o.tabstop = 4
 -- When expandtab=true, number of spaces that are written
 -- when tab is pressed
-vim.opt.shiftwidth = 4
+vim.o.shiftwidth = 4
 -- Highlight 80th column
-vim.opt.colorcolumn = "80"
+vim.o.colorcolumn = "80"
 
 -- Add border to floating windows
 vim.o.winborder = "rounded"
@@ -18,7 +18,7 @@ vim.g.mapleader = " "
 vim.g.maplocalleader = " "
 
 local function toggle_space_indent()
-	vim.opt.expandtab = not vim.opt.expandtab:get()
+	vim.o.expandtab = not vim.o.expandtab
 end
 
 vim.keymap.set("n", "<Leader>s", toggle_space_indent)
@@ -65,12 +65,12 @@ vim.keymap.set("n", "<M-w>", function()
 end, { silent = true })
 
 -- Enable relative numbers by default
-vim.opt.relativenumber = true
+vim.o.relativenumber = true
 
 -- Toggle relative numbers with Leader r
 vim.keymap.set("n", "<Leader>r", function()
-	vim.opt.relativenumber = not vim.opt.relativenumber:get()
+	vim.o.relativenumber = not vim.o.relativenumber
 end)
 
 -- Sync clipboard with plus registry
-vim.opt.clipboard = "unnamedplus"
+vim.o.clipboard = "unnamedplus"

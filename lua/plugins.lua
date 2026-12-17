@@ -95,8 +95,8 @@ require("lualine").setup({
 		lualine_x = {
 			"encoding",
 			function()
-				if vim.opt.expandtab:get() then
-					return "󱁐 " .. vim.opt.shiftwidth:get() .. " spaces"
+				if vim.o.expandtab then
+					return "󱁐 " .. vim.o.shiftwidth .. " spaces"
 				else
 					return " tabs"
 				end
