@@ -150,5 +150,8 @@ vim.keymap.set('n', '<leader>?', function() require('which-key').show({ global =
 -------------------------------------------------
 
 -- VimTeX
-vim.g.vimtex_view_method = "zathura_simple"
+-- VimTeX PDF viewer
+if vim.fn.executable("zathura") == 1 then
+	vim.g.vimtex_view_method = "zathura_simple"
+end
 
