@@ -19,9 +19,6 @@ vim.wo.concealcursor = "nc"
 -- (a=accents, b=bold/italic, d=delimiters, g=greek, m=math)
 vim.g.tex_conceal = "abdmg"
 
-vim.bo.makeprg = "latexmk -pdf -file-line-error -interaction=nonstopmode -synctex=1"
-vim.bo.errorformat = "%f:%l: %m,%-G%.%#"
-
 -- Normally, to vertically move on a wrapped line you would use gj and gk
 -- With this you can use j and k directly
 vim.keymap.set({ "n", "x" }, "j", "v:count == 0 ? 'gj' : 'j'", { buffer = true, expr = true, silent = true, desc = "Down (visual line)" })

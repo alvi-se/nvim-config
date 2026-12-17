@@ -146,3 +146,9 @@ vim.keymap.set('n', '<leader>xx', '<cmd>Trouble diagnostics toggle focus=false w
 vim.keymap.set('n', '<leader>?', function() require('which-key').show({ global = false }) end,
 	{ desc = "Buffer Local Keymaps (which-key)" })
 
+
+-------------------------------------------------
+
+-- VimTeX
+vim.g.vimtex_view_method = "zathura_simple"
+
